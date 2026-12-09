@@ -6,6 +6,10 @@
 
 StockAIsle is a mobile app that helps families and college roommates keep track of the food they have at home and the groceries they need to buy. Each household shares one inventory, grouped by storage location (fridge, freezer, pantry), and shared shopping lists. When a shopping trip is finished, the list is completed and the bought items move straight into the inventory, so the grocery list stays connected to the kitchen. The goal is to stop forgetting things at the store and keep food from going to waste. The app also works offline, since people often use shopping lists inside stores with bad signal.
 
+Things to add or consider from Andrew:
+how to delete items with 0 quantity
+the goal is making things easy
+
 ## ERD
 
 ```mermaid
