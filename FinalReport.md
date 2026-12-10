@@ -12,7 +12,11 @@ StockAIsle is a mobile app that helps families and roommates track the food they
 
 ![StockAIsle prototype: adding carrots to the shopping list, checking items off with no signal, and completing the trip](stockaisle-demo.gif)
 
-[Watch the full demo video (2:21)](stockaisle-demo.mp4)
+**Watch the full demo video (2:21)**
+
+https://github.com/user-attachments/assets/6e1d0675-a189-4fe8-a8e3-9e5ea1c0a8db
+
+
 
 The demo is an interactive prototype with sample data. The phone shows what a user taps, and the panels beside it show the request or query we expect each tap to cause.
 
