@@ -2,6 +2,8 @@
 
 **Team:** Mason Pace, Trey Parkinson, and Zachary Kakazu
 
+**Repo's:** [Frontend Repo](https://github.com/devmodo1230/StockAIsle-Frontend/tree/main),  [Backend Repo](https://github.com/devmodo1230/StockAIsle-Backend)
+
 ## Project summary
 
 StockAIsle is a mobile app that helps families and roommates track the food they have at home and the groceries they need to buy. Each household shares one inventory and its shopping lists, and finishing a shopping trip moves what was bought straight into the inventory.
